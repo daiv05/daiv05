@@ -2,9 +2,20 @@
 
 Developer focused on building reusable tools, integrating open APIs, and creating solutions around data, UX, and maintainable development standards.
 
-[![GitHub Follow](https://img.shields.io/github/followers/daiv05?label=Follow&style=social)](https://github.com/daiv05)
-[![Twitter Follow](https://img.shields.io/twitter/follow/daiv_09?style=social)](https://twitter.com/daiv_09)
-![Hireable](https://img.shields.io/badge/Hireable-Sí-34D058)
+### 🧰 Stack
+
+![Vue](https://img.shields.io/badge/Vue-3-42b883?logo=vue.js)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?logo=nuxt.js)
+![Laravel](https://img.shields.io/badge/Laravel-red?logo=laravel)
+![Rust](https://img.shields.io/badge/Rust-black?logo=rust)
+![TypeScript](https://img.shields.io/badge/TypeScript-blue?logo=typescript)
+
+### ⚙️ Focus
+
+![API First](https://img.shields.io/badge/API-First-6f42c1)
+![Reusable Architecture](https://img.shields.io/badge/Architecture-Reusable-2ea44f)
+![DX Focused](https://img.shields.io/badge/DX-Focused-blue)
+![Open APIs](https://img.shields.io/badge/Open-APIs-orange)
 
 ## 🧱 Technical Focus
 
