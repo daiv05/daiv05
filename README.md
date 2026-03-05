@@ -1,37 +1,38 @@
-# 👋 Hi, I´m David (daiv05)
+# 👋 Hi, I'm David (daiv05)
 
-Developer focused on creating reusable tools, integrations with open APIs, and solutions focused on data, UX, and standardization.
+Developer focused on building reusable tools, integrating open APIs, and creating solutions around data, UX, and maintainable development standards.
 
 [![GitHub Follow](https://img.shields.io/github/followers/daiv05?label=Follow&style=social)](https://github.com/daiv05)
 [![Twitter Follow](https://img.shields.io/twitter/follow/daiv_09?style=social)](https://twitter.com/daiv_09)
 ![Hireable](https://img.shields.io/badge/Hireable-Sí-34D058)
-![From](https://img.shields.io/badge/GitHub%20desde-2020--09--22-6f42c1)
-![Location](https://img.shields.io/badge/Ubicación-San%20Salvador-f97316)
 
-## 🧱 Technical focus
+## 🧱 Technical Focus
 
-- Frontend: Vue 3 · Vite · Vuetify · Tailwind · PrimeVue
-- Backend / APIs: PHP (Laravel) · Node.js · REST design · OAUTH 2.0
-- Tooling / DX: Templates, standards, TypeScript configuration
-- Data & Visualization: API integrations, charts, dashboards
-- Quality: Style standardization, repeatable configuration
+- **Frontend:** Vue 3 · Nuxt · Vite · Vuetify · Tailwind CSS · PrimeVue  
+- **Backend / APIs:** PHP (Laravel) · Node.js · REST API design · OAuth 2.0  
+- **DevOps / Infrastructure:** Linux environments · Docker · CI/CD (GitHub Actions) · HTTPS configuration  
+- **Tooling / DX:** Project templates · TypeScript configuration · Code standards  
+- **Data & Integrations:** API integrations · dashboards · data visualization  
+- **Architecture & Quality:** Maintainable architectures · role/permission systems · style standardization
 
 ## 🚀 Notable public projects
 
 | Project | What it solves | Stack / Approach | Value |
 |----------|--------------|-----------------|-------|
+| [vynta](https://github.com/daiv05/vynta) | Desktop application for Windows that allows you to annotate, highlight, and magnify | Rust · Vue 3 | Do I need it? I'll build it |
 | [musycharts-dcdv](https://github.com/daiv05/musycharts-dcdv) | Visualization of top genres and artists using the Spotify API | Vue · External API · Charts | Real integration with API + data insight |
 | [DVTemplate](https://github.com/daiv05/DVTemplate) | Vue 3 + Vuetify + Vite template to accelerate new projects | Vue 3 · Vuetify · Vite | DX, reuse, and standardization |
 | [laravel-spanish-translate](https://github.com/daiv05/laravel-spanish-translate) | Complete translation of Laravel 10 language files | PHP | Community contribution / localization |
-| [super-simulator](https://github.com/daiv05/super-simulator) | (Alt) Supermarket queue simulator (PyGame) | Python · PyGame · Modeling | Process logic, discrete simulation |
 | [ues-forms-api](https://github.com/daiv05/ues-forms-api) | Backend/API for survey and form management | PHP · REST · Data | Endpoint design and data management |
-|  [dv-standard](https://github.com/daiv05/dv-standard) | Standards/configuration base (TypeScript) | TS · Configuration | Cohesion and cross-cutting quality |
+| [dv-standard](https://github.com/daiv05/dv-standard) | Standards/configuration base (TypeScript) | TS · Configuration | Cohesion and cross-cutting quality |
 
-## 🧪 What they show
+## 🧩 What these projects demonstrate
 
-- Integrate real APIs and transform data into practical visualizations.
-- Think about reuse (templates and standards).
-- Translate domain requirements into data structures (inventories, forms).
+- Building real applications across different environments (web and desktop).
+- Designing APIs and backend services that support practical use cases.
+- Integrating external services and transforming data into useful visualizations.
+- Creating reusable tooling, templates, and standards to improve development workflows.
+- Focusing on maintainability, structure, and long-term project quality.
 
 ## 📈 Metrics
 
@@ -42,8 +43,8 @@ Developer focused on creating reusable tools, integrations with open APIs, and s
 
 ## ✨ Philosophy
 
-Build fewer disposable things and more reusable foundations.
-Clarity and consistency accelerate the growth of any stack.
+I prefer building foundations instead of one-off solutions.
+Good software grows from clear structures, consistent standards, and decisions that make future work easier.
 
 ## 📫 Contact
 
