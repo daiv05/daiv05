@@ -1,6 +1,6 @@
 # David Deras
 
-Tech Lead e ingeniero de software en San Salvador, El Salvador. En la Secretaría de Innovación de la Presidencia lidero un equipo de 5 personas y sigo programando: agentes LLM, pipelines RAG con PostgreSQL y pgvector, y los servicios en Laravel, Vue y Google Cloud donde corren.
+Tech Lead e ingeniero de software en San Salvador, El Salvador. En la Secretaría de Innovación de la Presidencia lidero un equipo de 4 personas y sigo programando: agentes LLM, pipelines RAG con PostgreSQL y pgvector, y los servicios en Laravel, Vue y Google Cloud donde corren.
 
 Soy egresado de Ingeniería de Sistemas Informáticos de la Universidad de El Salvador y estoy terminando la especialización en Machine Learning.
 
@@ -10,8 +10,7 @@ Soy egresado de Ingeniería de Sistemas Informáticos de la Universidad de El Sa
 
 | Proyecto | Qué hace | Stack |
 |---|---|---|
-| [maize-doctor-classifier](https://github.com/daiv05/maize-doctor-classifier) | Diagnostica 9 enfermedades, plagas y deficiencias del maíz con una foto de la hoja, sin conexión en Android. Macro-F1 de 0.947 con un modelo int8 de 3.5 MB. | PyTorch · Optuna · EfficientNet-Lite0 |
-| [maize-doctor-api](https://github.com/daiv05/maize-doctor-api) | Backend de DoctorMaiz para cuentas, sincronización de correcciones y publicación de versiones del APK. La app funciona completa sin él. | FastAPI · MySQL · Alembic · Docker |
+| [DoctorMaiz](https://huggingface.co/daiv05/corn-leaf-diseases-pests-and-deficiencies) | Diagnostica 9 enfermedades, plagas y deficiencias del maíz con una foto de la hoja, sin conexión en Android. Macro-F1 de 0.947 con un modelo int8 de 3.5 MB. El enlace lleva al dataset. | PyTorch · Optuna · EfficientNet-Lite0 · FastAPI |
 | [nlp-study-guide](https://github.com/daiv05/nlp-study-guide) | Question answering extractivo en español, desde contextos cortos hasta un sistema RAG con FAISS sobre documentos normativos. | Python · FAISS |
 | [vynta](https://github.com/daiv05/vynta) | App de Windows para anotar, resaltar y hacer zoom sobre la pantalla, publicada en Microsoft Store. | Rust · Tauri · Vue 3 |
 | [fifa-world-cup-model](https://github.com/daiv05/fifa-world-cup-model) | Predice resultados del Mundial 2026 con XGBoost, LightGBM y simulación Monte Carlo. | Python · XGBoost · LightGBM |
