@@ -1,6 +1,6 @@
 # David Deras
 
-Tech Lead e ingeniero de software en San Salvador, El Salvador. En la Secretaría de Innovación de la Presidencia lidero un equipo de 4 personas y sigo programando: agentes LLM, pipelines RAG con PostgreSQL y pgvector, y los servicios en Laravel, Vue y Google Cloud donde corren.
+Tech Lead e ingeniero de software en San Salvador, El Salvador. En la Secretaría de Innovación de la Presidencia coordino un equipo de cuatro personas. Trabajo con agentes LLM, pipelines RAG con PostgreSQL y pgvector, y los servicios en Laravel, Vue y Google Cloud donde funcionan.
 
 Soy egresado de Ingeniería de Sistemas Informáticos de la Universidad de El Salvador y estoy terminando la especialización en Machine Learning.
 
